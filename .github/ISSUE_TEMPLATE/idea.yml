@@ -1,0 +1,9 @@
+name: Idea
+description: A feature, a use, an AI colleague for PC 2. 한국어도 좋습니다.
+labels: [enhancement]
+body:
+  - type: textarea
+    attributes: { label: What situation would it help with? }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: What should multiseatcom do? }

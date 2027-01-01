@@ -1,0 +1,12 @@
+name: It works (or not) on my PC
+description: Test reports from other PCs help us most. 한국어도 좋습니다.
+labels: [test report]
+body:
+  - type: input
+    attributes: { label: Windows edition and build, placeholder: "Windows 11 Home 26200" }
+    validations: { required: true }
+  - type: input
+    attributes: { label: Graphics card and monitors }
+  - type: textarea
+    attributes: { label: What did the two of you do, and how did it go? }
+    validations: { required: true }

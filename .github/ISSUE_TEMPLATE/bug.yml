@@ -1,0 +1,14 @@
+name: Something is broken
+description: A seat does not start, a mouse is missing, a sibling is crying. 한국어도 좋습니다.
+labels: [bug]
+body:
+  - type: textarea
+    attributes: { label: What happened, and what did you expect? }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: How can we make it happen again? }
+  - type: textarea
+    attributes:
+      label: Diagnostics
+      description: "Settings → Copy diagnostics, then paste here. Names and serial numbers are blanked, but please read it before you post it."
+      render: text

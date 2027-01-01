@@ -1,0 +1,7 @@
+title: multiseatcom
+description: Free, open source ASTER alternative for Windows. One PC, two people, two desktops.
+theme: jekyll-theme-primer
+plugins: [jekyll-sitemap]
+defaults:
+  - scope: { path: "" }
+    values: { image: /images/banner.png }
