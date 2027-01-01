@@ -21,3 +21,18 @@ multiseatcom is free, open source multiseat software that lets two people use on
 
 - [컴퓨터 한 대로 두 명이 동시에 쓰는 방법](ko/one-pc-two-people.md)
 - [ASTER 대안: 무료 오픈소스 멀티시트 프로그램](ko/aster-alternative.md)
+
+## 日本語
+
+- [1台のPCを2人で同時に使う方法](ja/one-pc-two-people.md)
+- [ASTERの代替ソフト: 無料・オープンソースのマルチシート](ja/aster-alternative.md)
+
+## Русский
+
+- [Два пользователя на одном компьютере одновременно](ru/one-pc-two-people.md)
+- [Аналог ASTER: бесплатная программа с открытым кодом](ru/aster-alternative.md)
+
+## Español
+
+- [Cómo usar una PC para dos personas al mismo tiempo](es/one-pc-two-people.md)
+- [Alternativa a ASTER gratis y de código abierto](es/aster-alternative.md)

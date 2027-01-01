@@ -1,6 +1,6 @@
 # Contributing
 
-Bug reports, test reports from your PC, translations and code are all welcome. English or Korean, both are fine.
+Bug reports, test reports from your PC, translations and code are all welcome. English and Korean are easiest for us; any language is fine.
 
 ## The most useful thing you can do
 
@@ -22,6 +22,12 @@ cargo test
 `tools\install.ps1 -Pc2 "account of PC 2"` installs that build. After that, raising the version in `Cargo.toml` and running `package.cmd` updates the installed copy.
 
 Tests marked `#[ignore]` touch real devices or play sound. Read the comment above one before you run it.
+
+## Translations
+
+The window speaks English, Korean, Japanese, Russian and Spanish. The texts are in `src/lang/*.txt`, one `English=translation` per line. `{1}` stands for a name or a number and must stay. Everything but English and Korean was written without a native speaker, so corrections are very welcome.
+
+For a new language, copy a file, translate it and add a line to `TEXTS` in `src/lang.rs`. `cargo test` tells you what is missing.
 
 ## Pull request rules
 

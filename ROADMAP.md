@@ -14,7 +14,7 @@ Next on the list:
 - More than one monitor for PC 2
 - Separate sound without the Steam virtual speaker
 - A signed exe
-- Other interface languages
+- More languages. Today: English, Korean, Japanese, Russian and Spanish
 
 ## Paid plan, later
 

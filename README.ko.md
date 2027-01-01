@@ -4,15 +4,17 @@
 
 <p align="center"><b>컴퓨터 한 대로 두 명이 동시에. 무료 오픈소스 ASTER 대안입니다.</b></p>
 
-<p align="center"><a href="https://github.com/Hyunki6040/multiseat-com/releases/latest/download/multiseat-com.exe"><b>다운로드</b></a> · <a href="#설치">설치</a> · <a href="#못-하는-것">못 하는 것</a> · <a href="ROADMAP.md">로드맵</a> · <a href="README.md">English</a></p>
+<p align="center"><a href="https://github.com/Hyunki6040/multiseat-com/releases/latest/download/multiseat-com.exe"><b>다운로드</b></a> · <a href="#설치">설치</a> · <a href="#못-하는-것">못 하는 것</a> · <a href="ROADMAP.md">로드맵</a></p>
+
+<p align="center"><a href="README.md">English</a> · 한국어 · <a href="README.ja.md">日本語</a> · <a href="README.ru.md">Русский</a> · <a href="README.es.md">Español</a></p>
 
 multiseatcom은 Windows PC 한 대를 두 사람이 동시에 따로 쓰게 해 주는 무료 오픈소스 멀티시트 프로그램입니다. 모니터, 키보드, 마우스를 하나씩 더 꽂으면 두 번째 사람이 자기 Windows 계정으로 자기 바탕 화면을 씁니다. 상용 프로그램 ASTER의 2인용 대안이고, 라이선스는 MIT입니다.
 
 이름은 웹사이트 주소처럼 생겼지만 아닙니다. `.com`을 살 돈으로 마우스를 하나 더 샀습니다.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/images/dark.png">
-  <img src="docs/images/light.png" alt="모니터, 키보드, 마우스, 스피커를 PC 1과 PC 2로 나누는 multiseatcom 제어 창" width="760">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/ko_dark.png">
+  <img src="docs/images/ko_light.png" alt="모니터, 키보드, 마우스, 스피커를 PC 1과 PC 2로 나누는 multiseatcom 제어 창" width="760">
 </picture>
 
 ## 이런 상황이라면
@@ -42,12 +44,12 @@ multiseatcom은 Windows PC 한 대를 두 사람이 동시에 따로 쓰게 해 
 **준비물:** 64비트 Windows 11, 모니터 2대, USB 키보드와 마우스 2벌, 암호가 있는 두 번째 Windows 계정. PIN만으로는 안 됩니다.
 
 1. [multiseat-com.exe](https://github.com/Hyunki6040/multiseat-com/releases/latest/download/multiseat-com.exe)를 받아 실행합니다. 아직 코드 서명이 없어서 SmartScreen 경고가 뜰 수 있습니다. 불안하면 [직접 빌드](CONTRIBUTING.md#build)하세요.
-2. **Set PC 2 account**를 누르고 두 번째 사람의 계정과 암호를 입력합니다.
-3. **Install service**를 누릅니다. 관리자 확인 창이 한 번 뜹니다.
-4. **Two people**을 고르고, 두 번째 사람의 장치를 PC 2로 끌어 놓습니다.
-5. 오른쪽 위를 **On**으로 바꾸고 **Apply**를 누릅니다.
+2. **PC 2 계정 입력**를 누르고 두 번째 사람의 계정과 암호를 입력합니다.
+3. **서비스 설치**를 누릅니다. 관리자 확인 창이 한 번 뜹니다.
+4. **2인**을 고르고, 두 번째 사람의 장치를 PC 2로 끌어 놓습니다.
+5. 오른쪽 위를 **켜짐**으로 바꾸고 **적용**을 누릅니다.
 
-화면 글자는 영어입니다. 제거하려면 관리자 터미널에서 실행하세요.
+화면은 Windows 표시 언어를 따라 한국어, 영어, 일본어, 러시아어, 스페인어로 나옵니다. 제거하려면 관리자 터미널에서 실행하세요.
 
 ```powershell
 & "$env:ProgramFiles\multiseat-com\multiseat-com.exe" remove
@@ -87,7 +89,7 @@ child session은 Microsoft가 문서로 공개한 기능입니다. 다만 두 �
 
 동생과의 평화 협정에 도움이 됐다면 [Star](https://github.com/Hyunki6040/multiseat-com)를 눌러 주세요. 다른 집 동생도 이 프로그램을 찾을 수 있게 됩니다.
 
-버그를 찾았다면 Settings의 **Copy diagnostics**를 눌러 [이슈](https://github.com/Hyunki6040/multiseat-com/issues/new/choose)에 붙여 넣어 주세요. 한국어로 써도 됩니다. 코드를 보태고 싶다면 [CONTRIBUTING](CONTRIBUTING.md)부터 읽어 주세요.
+버그를 찾았다면 설정의 **진단 정보 복사**를 눌러 [이슈](https://github.com/Hyunki6040/multiseat-com/issues/new/choose)에 붙여 넣어 주세요. 한국어로 써도 됩니다. 코드를 보태고 싶다면 [CONTRIBUTING](CONTRIBUTING.md)부터 읽어 주세요.
 
 ---
 

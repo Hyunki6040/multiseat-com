@@ -2,6 +2,7 @@
 title: 컴퓨터 한 대로 두 명이 동시에 쓰는 방법
 description: 본체 하나에 모니터, 키보드, 마우스를 두 벌 연결해 두 사람이 따로 쓰는 방법. 준비물, 설치 순서, 스팀을 둘이 따로 켜는 법까지 정리했습니다.
 lang: ko
+topic: two-people
 ---
 
 # 컴퓨터 한 대로 두 명이 동시에 쓰는 방법
@@ -23,10 +24,10 @@ lang: ko
 
 1. Windows **설정 → 계정 → 다른 사용자**에서 계정을 하나 더 만들고 한 번 로그인합니다.
 2. [multiseatcom](https://github.com/Hyunki6040/multiseat-com/releases/latest)을 받아 실행합니다.
-3. **Set PC 2 account**를 누르고 그 계정과 암호를 입력합니다.
-4. **Install service**를 누르고 관리자 확인 창에서 허용합니다.
-5. **Two people**을 고르고 모니터, 키보드, 마우스를 하나씩 PC 2로 끌어 놓습니다.
-6. 오른쪽 위를 **On**으로 바꾸고 **Apply**를 누릅니다.
+3. **PC 2 계정 입력**를 누르고 그 계정과 암호를 입력합니다.
+4. **서비스 설치**를 누르고 관리자 확인 창에서 허용합니다.
+5. **2인**을 고르고 모니터, 키보드, 마우스를 하나씩 PC 2로 끌어 놓습니다.
+6. 오른쪽 위를 **켜짐**으로 바꾸고 **적용**을 누릅니다.
 
 어느 키보드가 어느 카드인지 모르겠다면 아무 키나 눌러 보세요. 그 키보드의 카드에 불이 들어옵니다.
 
@@ -49,6 +50,6 @@ powershell -ExecutionPolicy Bypass -File steam-pc2.ps1 -User "PC 2 계정"
 
 ## PC 2에서 앱이 안 열릴 때
 
-같은 계정이 다른 화면에도 로그인되어 있고, 그쪽에 앱이 열려 있을 가능성이 큽니다. PC 2의 multiseatcom 창에서 **Sign out leftovers**를 누르세요.
+같은 계정이 다른 화면에도 로그인되어 있고, 그쪽에 앱이 열려 있을 가능성이 큽니다. PC 2의 multiseatcom 창에서 **남은 로그인 정리**를 누르세요.
 
 [프로젝트로 돌아가기](https://github.com/Hyunki6040/multiseat-com/blob/main/README.ko.md) · [ASTER 대안 비교](aster-alternative.md)

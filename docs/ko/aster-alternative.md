@@ -2,6 +2,7 @@
 title: "ASTER 대안: 무료 오픈소스 멀티시트 프로그램"
 description: 컴퓨터 한 대를 여러 명이 쓰게 해 주는 ASTER와 무료 오픈소스 대안 multiseatcom을 비교했습니다. 두 명이면 무료로 충분하고, 세 명부터는 ASTER가 맞습니다.
 lang: ko
+topic: aster
 ---
 
 # ASTER 대안: 무료 오픈소스 멀티시트 프로그램
@@ -19,7 +20,6 @@ multiseatcom은 Windows 11 PC 한 대를 두 명이 쓰게 해 주는 무료 오
 | PC 한 대당 인원 | 2명 | 최대 12명, 판매처를 통하면 16명 |
 | 라이선스 확인 | 없음 | 인터넷 또는 USB 키 |
 | Windows | 11, 64비트 | 7, 8, 10, 11, Server 2016, 2019, 2022 |
-| 화면 언어 | 영어 | 판매사 확인 |
 
 ASTER 정보는 [공식 사이트](https://ibiksoft.com/)에서 2027년 1월 2일에 확인했습니다. multiseatcom은 ASTER와 관계가 없습니다.
 

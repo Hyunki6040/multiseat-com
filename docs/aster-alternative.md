@@ -1,6 +1,8 @@
 ---
 title: "ASTER alternative: free and open source multiseat for Windows"
 description: Free ASTER alternatives for Windows compared. When multiseatcom is enough for two people on one PC, and when you should buy ASTER instead.
+lang: en
+topic: aster
 ---
 
 # ASTER alternative: free and open source multiseat for Windows

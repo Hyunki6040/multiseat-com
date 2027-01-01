@@ -1,6 +1,8 @@
 ---
 title: "Two people, one PC: how to use one computer for two users at once"
 description: How two users can share one Windows PC at the same time with two monitors, two keyboards and two mice. What you need, the steps, and Steam for both.
+lang: en
+topic: two-people
 ---
 
 # Two people, one PC: how to use one computer for two users at once

@@ -11,7 +11,9 @@
   <a href="https://github.com/Hyunki6040/multiseat-com/stargazers"><img src="https://img.shields.io/github/stars/Hyunki6040/multiseat-com?style=flat" alt="GitHub stars"></a>
 </p>
 
-<p align="center"><a href="https://github.com/Hyunki6040/multiseat-com/releases/latest/download/multiseat-com.exe"><b>Download</b></a> · <a href="#install">Install</a> · <a href="#what-it-cannot-do">Limits</a> · <a href="#faq">FAQ</a> · <a href="ROADMAP.md">Roadmap</a> · <a href="README.ko.md">한국어</a></p>
+<p align="center"><a href="https://github.com/Hyunki6040/multiseat-com/releases/latest/download/multiseat-com.exe"><b>Download</b></a> · <a href="#install">Install</a> · <a href="#what-it-cannot-do">Limits</a> · <a href="#faq">FAQ</a> · <a href="ROADMAP.md">Roadmap</a></p>
+
+<p align="center">English · <a href="README.ko.md">한국어</a> · <a href="README.ja.md">日本語</a> · <a href="README.ru.md">Русский</a> · <a href="README.es.md">Español</a></p>
 
 multiseatcom is free, open source multiseat software that lets two people use one Windows PC at the same time. Plug in a second monitor, keyboard and mouse, and the second person gets their own desktop, signed in to their own Windows account. It is an alternative to the commercial program ASTER for two seats, under the MIT license.
 
@@ -43,6 +45,7 @@ Everything in this table is free, and stays free.
 | Three profiles and an undo | Workday, weekend, truce |
 | Emergency recovery | `Ctrl+Alt+Shift+F12` gives every device back to PC 1 |
 | Updates that roll back | If a new version does not stay up, the old one returns |
+| Five languages | English, 한국어, 日本語, Русский, Español. The window follows the language of Windows |
 | Keep awake, notifications, diagnostics, tray icon, dark mode | The boring things you would miss |
 
 <details>
