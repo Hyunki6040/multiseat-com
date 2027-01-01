@@ -12,10 +12,7 @@ multiseatcomは、1台のWindows PCを2人で同時に、別々に使えるよ�
 
 名前はサイトのアドレスに見えますが、違います。`.com`を買うお金で、マウスをもう1個買いました。
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/images/ja_dark.png">
-  <img src="docs/images/ja_light.png" alt="モニター、キーボード、マウス、スピーカーをPC 1とPC 2に分けるmultiseatcomの画面" width="760">
-</picture>
+<img src="docs/images/ja_light.png" alt="モニター、キーボード、マウス、スピーカーをPC 1とPC 2に分けるmultiseatcomの画面" width="760">
 
 ## こんなこと、ありませんか
 

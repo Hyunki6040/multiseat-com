@@ -31,6 +31,8 @@ You do not need a second graphics card, a virtual machine or a second Windows in
 
 Not sure which keyboard is which? Press a key. Its card lights up.
 
+![The multiseatcom window with devices divided between PC 1 and PC 2](images/light.png)
+
 ## Two Steam accounts on one PC
 
 Steam runs only once per PC, so PC 2 needs a copy of it.

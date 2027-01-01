@@ -12,10 +12,7 @@ multiseatcom — бесплатная программа с открытым к�
 
 Нет, это не сайт. Деньги на домен `.com` ушли на вторую мышь.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/images/ru_dark.png">
-  <img src="docs/images/ru_light.png" alt="Окно multiseatcom: мониторы, клавиатуры, мыши и динамики разделены между PC 1 и PC 2" width="760">
-</picture>
+<img src="docs/images/ru_light.png" alt="Окно multiseatcom: мониторы, клавиатуры, мыши и динамики разделены между PC 1 и PC 2" width="760">
 
 ## Знакомо?
 

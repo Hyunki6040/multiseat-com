@@ -12,10 +12,7 @@ multiseatcom은 Windows PC 한 대를 두 사람이 동시에 따로 쓰게 해 
 
 이름은 웹사이트 주소처럼 생겼지만 아닙니다. `.com`을 살 돈으로 마우스를 하나 더 샀습니다.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/images/ko_dark.png">
-  <img src="docs/images/ko_light.png" alt="모니터, 키보드, 마우스, 스피커를 PC 1과 PC 2로 나누는 multiseatcom 제어 창" width="760">
-</picture>
+<img src="docs/images/ko_light.png" alt="모니터, 키보드, 마우스, 스피커를 PC 1과 PC 2로 나누는 multiseatcom 제어 창" width="760">
 
 ## 이런 상황이라면
 

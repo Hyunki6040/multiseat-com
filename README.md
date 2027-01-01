@@ -19,10 +19,7 @@ multiseatcom is free, open source multiseat software that lets two people use on
 
 And no, it is not a website. We spent the `.com` money on a second mouse.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/images/dark.png">
-  <img src="docs/images/light.png" alt="The multiseatcom window: monitors, keyboards, mice and speakers divided between PC 1 and PC 2" width="760">
-</picture>
+<img src="docs/images/light.png" alt="The multiseatcom window: monitors, keyboards, mice and speakers divided between PC 1 and PC 2" width="760">
 
 ## Does this sound like you?
 
@@ -50,10 +47,7 @@ Everything in this table is free, and stays free.
 
 <details>
 <summary>Settings page</summary>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/images/settings_dark.png">
-  <img src="docs/images/settings_light.png" alt="Settings of multiseatcom: volume per person, clipboard, profiles and emergency recovery" width="760">
-</picture>
+<img src="docs/images/settings_light.png" alt="Settings of multiseatcom: volume per person, clipboard, profiles and emergency recovery" width="760">
 </details>
 
 ## Install

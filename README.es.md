@@ -12,10 +12,7 @@ multiseatcom es un programa multiseat gratis y de código abierto con el que dos
 
 Y no, no es un sitio web. El dinero del `.com` se fue en un segundo ratón.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/images/es_dark.png">
-  <img src="docs/images/es_light.png" alt="Ventana de multiseatcom: monitores, teclados, ratones y altavoces repartidos entre PC 1 y PC 2" width="760">
-</picture>
+<img src="docs/images/es_light.png" alt="Ventana de multiseatcom: monitores, teclados, ratones y altavoces repartidos entre PC 1 y PC 2" width="760">
 
 ## ¿Le suena?
 

@@ -31,6 +31,8 @@ No hace falta otra tarjeta gráfica ni una máquina virtual.
 
 ¿No sabe cuál teclado es cuál? Pulse una tecla y su tarjeta se ilumina.
 
+![Ventana de multiseatcom con los dispositivos repartidos entre PC 1 y PC 2](../images/es_light.png)
+
 ## Dos cuentas de Steam en una PC
 
 Steam se ejecuta una sola vez por PC, así que PC 2 necesita una copia.
